@@ -1,8 +1,8 @@
-\# Mobile Sales Analysis Dashboard | Power BI
+# Mobile Sales Analysis Dashboard | Power BI
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,63 +14,63 @@ The project covers an end-to-end data analytics workflow, including data cleanin
 
 
 
-\## Business Objectives
+## Business Objectives
 
 
 
-\- Monitor overall sales performance and revenue.
+- Monitor overall sales performance and revenue.
 
-\- Identify top-performing mobile brands and models.
+- Identify top-performing mobile brands and models.
 
-\- Analyze geographical sales distribution.
+- Analyze geographical sales distribution.
 
-\- Understand customer ratings and payment preferences.
+- Understand customer ratings and payment preferences.
 
-\- Track sales trends and transaction patterns.
+- Track sales trends and transaction patterns.
 
-\- Support data-driven business decisions.
-
-
-
-\## Tools \& Technologies
+- Support data-driven business decisions.
 
 
 
-\- Microsoft Power BI Desktop
-
-\- Power Query
-
-\- Microsoft Excel
-
-\- Data Cleaning and Transformation
-
-\- Data Visualization
-
-\- Business Intelligence
+## Tools & Technologies
 
 
 
-\## Project Workflow
+- Microsoft Power BI Desktop
+
+- Power Query
+
+- Microsoft Excel
+
+- Data Cleaning and Transformation
+
+- Data Visualization
+
+- Business Intelligence
 
 
 
-1\. Data Collection
-
-2\. Data Cleaning using Power Query
-
-3\. Data Transformation
-
-4\. Data Analysis
-
-5\. KPI Development
-
-6\. Interactive Dashboard Creation
-
-7\. Business Insights
+## Project Workflow
 
 
 
-\## Data Cleaning \& Transformation
+1. Data Collection
+
+2. Data Cleaning using Power Query
+
+3. Data Transformation
+
+4. Data Analysis
+
+5. KPI Development
+
+6. Interactive Dashboard Creation
+
+7. Business Insights
+
+
+
+## Data Cleaning & Transformation
 
 
 
@@ -82,7 +82,7 @@ The transformation steps are available in the Power BI project file under Power 
 
 
 
-\## Key Performance Indicators (KPIs)
+## Key Performance Indicators (KPIs)
 
 
 
@@ -100,37 +100,37 @@ The transformation steps are available in the Power BI project file under Power 
 
 
 
-\## Dashboard Features
+## Dashboard Features
 
 
 
-\- City-wise sales analysis using map visualization.
+- City-wise sales analysis using map visualization.
 
-\- Brand-wise sales performance comparison.
+- Brand-wise sales performance comparison.
 
-\- Daily quantity sold analysis.
+- Daily quantity sold analysis.
 
-\- Payment method distribution.
+- Payment method distribution.
 
-\- Customer rating analysis.
+- Customer rating analysis.
 
-\- Day-wise sales trends.
+- Day-wise sales trends.
 
-\- Interactive brand performance table.
+- Interactive brand performance table.
 
-\- Dynamic slicers for month, mobile model, brand, city, and payment method.
-
-
-
-\## Dashboard Preview
+- Dynamic slicers for month, mobile model, brand, city, and payment method.
 
 
 
-!\[Mobile Sales Dashboard](Dashboard%20image.png)
+## Dashboard Preview
 
 
 
-\## Business Insights
+[Mobile Sales Dashboard](Dashboard%20image.png)
+
+
+
+## Business Insights
 
 
 
@@ -138,19 +138,19 @@ The dashboard enables users to:
 
 
 
-\- Identify high-performing brands and geographical markets.
+- Identify high-performing brands and geographical markets.
 
-\- Understand customer payment preferences.
+- Understand customer payment preferences.
 
-\- Evaluate customer satisfaction through ratings.
+- Evaluate customer satisfaction through ratings.
 
-\- Monitor sales fluctuations over time.
+- Monitor sales fluctuations over time.
 
-\- Support sales planning and business strategies.
+- Support sales planning and business strategies.
 
 
 
-\## Project Files
+## Project Files
 
 
 
@@ -168,43 +168,43 @@ The dashboard enables users to:
 
 
 
-\## How to Use
+## How to Use
 
 
 
-1\. Download the dataset and Power BI project file.
+1. Download the dataset and Power BI project file.
 
-2\. Open the .pbix file using Microsoft Power BI Desktop.
+2. Open the .pbix file using Microsoft Power BI Desktop.
 
-3\. Update the dataset source path if required.
+3. Update the dataset source path if required.
 
-4\. Explore the dashboard using interactive filters.
+4. Explore the dashboard using interactive filters.
 
-5\. Open Power Query Editor to review data transformation steps.
-
-
-
-\## Skills Demonstrated
+5. Open Power Query Editor to review data transformation steps.
 
 
 
-\- Data Cleaning
-
-\- Data Transformation
-
-\- Exploratory Data Analysis
-
-\- KPI Development
-
-\- Dashboard Designing
-
-\- Business Intelligence
-
-\- Analytical Thinking
+## Skills Demonstrated
 
 
 
-\## Author
+- Data Cleaning
+
+- Data Transformation
+
+- Exploratory Data Analysis
+
+- KPI Development
+
+- Dashboard Designing
+
+- Business Intelligence
+
+- Analytical Thinking
+
+
+
+## Author
 
 
 
